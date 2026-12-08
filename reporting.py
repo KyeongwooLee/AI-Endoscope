@@ -4,11 +4,11 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
-from .answers import CLASSES
-from .evaluation import bundles, reward_test_points
-from .learning import binary_metrics, probability_metrics, weight_by_problem
-from .stages import load_bank, problems
-from .storage import read, write
+from answers import CLASSES
+from evaluation import bundles, reward_test_points
+from learning import binary_metrics, probability_metrics, weight_by_problem
+from stages import load_bank, problems
+from storage import read, write
 
 TYPES = ("A", *CLASSES, "B1", "C1", "E1", "E2", "unclassified")
 

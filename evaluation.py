@@ -6,13 +6,13 @@ from itertools import product
 
 import numpy as np
 
-from .answers import CLASSES, distribution
-from .correction import (ALPHAS, REWARD_THRESHOLDS, Assessment, CorrectionConfig, assess,
+from answers import CLASSES, distribution
+from correction import (ALPHAS, REWARD_THRESHOLDS, Assessment, CorrectionConfig, assess,
                          class_probabilities, correct, regenerate, route, vote)
-from .learning import load_rewards, predict_probe, score_reward
-from .model import BudgetExhausted, Engine, Problem
-from .stages import build_bank, build_rollouts, problems, read_features, read_rollouts, score
-from .storage import read, write
+from learning import load_rewards, predict_probe, score_reward
+from model import BudgetExhausted, Engine, Problem
+from stages import build_bank, build_rollouts, problems, read_features, read_rollouts, score
+from storage import read, write
 
 
 def bundles(deps, config):

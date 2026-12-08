@@ -6,12 +6,12 @@ import os
 import re
 from pathlib import Path
 
-from .data import RELEASES, consistency_assets
-from .evaluation import eval_stage, tune_stage
-from .reporting import report_stage
-from .stages import (distributions_stage, features_stage, label_bank_stage, prepare_stage,
+from data import RELEASES, consistency_assets
+from evaluation import eval_stage, tune_stage
+from reporting import report_stage
+from stages import (distributions_stage, features_stage, label_bank_stage, prepare_stage,
                      probes_stage, rewards_stage, rollouts_stage)
-from .storage import Stage, environment, read, sha256, source
+from storage import Stage, environment, read, sha256, source
 
 PREPARE = "prepare"
 BANK = "generate-label-bank"

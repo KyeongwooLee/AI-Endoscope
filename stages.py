@@ -6,12 +6,12 @@ from decimal import Decimal
 import numpy as np
 import torch
 
-from .answers import CLASSES, REFUSAL_VERSION, REFUSALS, distribution, extract, grade
-from .data import CONSISTENCY_TAG, prepare, validate_partitions
-from .learning import learn_probes, train_reward
-from .model import (GSM_SYSTEM, GSM_USER, HIDDEN_SIZE, HOOK, MAX_NEW, MATH_SYSTEM, MATH_USER, TEMPERATURE, TOP_P,
+from answers import CLASSES, REFUSAL_VERSION, REFUSALS, distribution, extract, grade
+from data import CONSISTENCY_TAG, prepare, validate_partitions
+from learning import learn_probes, train_reward
+from model import (GSM_SYSTEM, GSM_USER, HIDDEN_SIZE, HOOK, MAX_NEW, MATH_SYSTEM, MATH_USER, TEMPERATURE, TOP_P,
                     Engine, Problem, prefix_positions, response_id, response_seed)
-from .storage import digest, index, read, sha256, write
+from storage import digest, index, read, sha256, write
 
 
 def prepare_stage(stage, config, cache, _deps):

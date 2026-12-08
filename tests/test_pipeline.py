@@ -7,10 +7,11 @@ import numpy as np
 import pytest
 import torch
 
-from experiments.integrated_correction import __main__ as cli, stages
-from experiments.integrated_correction.__main__ import STAGES, execute
-from experiments.integrated_correction.model import HIDDEN_SIZE, BudgetExhausted, Engine, response_id, response_seed
-from experiments.integrated_correction.storage import Stage, read, write
+import main as cli
+import stages
+from main import STAGES, execute
+from model import HIDDEN_SIZE, BudgetExhausted, Engine, response_id, response_seed
+from storage import Stage, read, write
 
 
 class FixtureEngine:

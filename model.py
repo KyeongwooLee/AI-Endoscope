@@ -10,7 +10,7 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 
-from .storage import digest, sha256
+from storage import digest, sha256
 
 LAYER = 19
 HIDDEN_SIZE = 1536

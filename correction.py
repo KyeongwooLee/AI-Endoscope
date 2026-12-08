@@ -5,9 +5,9 @@ from dataclasses import dataclass
 import numpy as np
 import torch
 
-from .answers import CLASSES, cluster, equivalent, parse_response
-from .learning import predict_probe, reward_values
-from .model import MAX_NEW, BudgetExhausted
+from answers import CLASSES, cluster, equivalent, parse_response
+from learning import predict_probe, reward_values
+from model import MAX_NEW, BudgetExhausted
 
 BLOCK = 4
 MAX_INTERVENTIONS = 32

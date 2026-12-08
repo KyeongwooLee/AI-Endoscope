@@ -5,16 +5,17 @@ import numpy as np
 import pytest
 import torch
 
-from experiments.integrated_correction import answers, correction
-from experiments.integrated_correction.answers import distribution, equivalent, extract, grade, parse_response
-from experiments.integrated_correction.correction import (Assessment, CorrectionConfig, correct, displacement,
+import answers
+import correction
+from answers import distribution, equivalent, extract, grade, parse_response
+from correction import (Assessment, CorrectionConfig, correct, displacement,
                                                           mixed_reward, rms, route)
-from experiments.integrated_correction.data import CONSISTENCY_TAG, consistency_rows, group_id, split_problems, validate_partitions
-from experiments.integrated_correction.learning import fit_probe, predict_probe, train_reward, weight_by_problem
-from experiments.integrated_correction.model import (BudgetExhausted, Engine, Problem, prefix_positions,
+from data import CONSISTENCY_TAG, consistency_rows, group_id, split_problems, validate_partitions
+from learning import fit_probe, predict_probe, train_reward, weight_by_problem
+from model import (BudgetExhausted, Engine, Problem, prefix_positions,
                                                      reasoning_length, response_id, response_seed, sample_top_p)
-from experiments.integrated_correction.stages import read_rollouts, release_bank, validate_responses
-from experiments.integrated_correction.storage import Stage, digest, sha256, write
+from stages import read_rollouts, release_bank, validate_responses
+from storage import Stage, digest, sha256, write
 
 
 def label_bank(correct, wrong, explicit_refusals=0):

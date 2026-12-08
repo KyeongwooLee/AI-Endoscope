@@ -9,8 +9,8 @@ from sklearn.preprocessing import StandardScaler
 from torch import nn
 from torch.nn import functional as F
 
-from .answers import CLASSES
-from .model import HIDDEN_SIZE
+from answers import CLASSES
+from model import HIDDEN_SIZE
 
 C_GRID = (.01, .1, 1., 10.)
 

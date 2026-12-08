@@ -14,8 +14,8 @@ from zipfile import ZipFile
 from huggingface_hub import HfApi
 import pyarrow.parquet as pq
 
-from .answers import extract
-from .storage import digest, index, sha256
+from answers import extract
+from storage import digest, index, sha256
 
 DATASETS = {
     "gsm8k": ("openai/gsm8k", ("main",)),

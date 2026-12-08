@@ -6,10 +6,10 @@ from pathlib import Path
 import pytest
 import torch
 
-from experiments.integrated_correction import correction
-from experiments.integrated_correction.correction import Assessment, CorrectionConfig, block, correct
-from experiments.integrated_correction.model import MAX_NEW, Engine, Problem
-from experiments.integrated_correction.storage import read
+import correction
+from correction import Assessment, CorrectionConfig, block, correct
+from model import MAX_NEW, Engine, Problem
+from storage import read
 
 
 @pytest.fixture(scope="module")
